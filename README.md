@@ -1,5 +1,9 @@
 # Validatore Fatture Elettroniche
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/)
+[![uv](https://img.shields.io/badge/uv-package%20manager-green.svg)](https://github.com/astral-sh/uv)
+
 Utility Python professionale per la validazione di file XML delle fatture elettroniche italiane secondo lo standard dell'Agenzia delle Entrate (versione 1.9).
 
 ## Caratteristiche
@@ -44,8 +48,8 @@ uv --version
 
 ```bash
 # 1. Clona repository
-git clone <repository-url>
-cd validatore-fatture
+git clone https://github.com/StefanoCapezzone/validatore-fatture-elettroniche.git
+cd validatore-fatture-elettroniche
 
 # 2. Installa dipendenze (crea automaticamente virtual env)
 uv sync
@@ -261,9 +265,20 @@ uv run python download_schemas.py
 
 Piu dettagli nella [Guida Onboarding](docs/ONBOARDING.md).
 
+## Contribuire
+
+Contributi benvenuti! Leggi [CONTRIBUTING.md](CONTRIBUTING.md) per le linee guida.
+
+### Quick Contribute
+1. Fork il repository
+2. Crea branch: `git checkout -b feature/nome`
+3. Commit: `git commit -am 'feat: aggiungi feature'`
+4. Push: `git push origin feature/nome`
+5. Crea Pull Request
+
 ## Licenza
 
-MIT License
+MIT License - vedi [LICENSE](LICENSE)
 
 ## Note
 
